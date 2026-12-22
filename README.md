@@ -15,10 +15,13 @@ I'm a freelance web developer. I design and build websites for businesses, then 
 <p align="center">
 <a href="https://www.synergycropsolutions.com/"><img src="./assets/synergy.svg" width="49%" alt="Synergy Crop Solutions, client work. Product catalogue, crop and disease finder, distributor locator and admin dashboard, in four languages."></a>
 <a href="https://github.com/vineet213/AI-Orchestrator"><img src="./assets/print-ai.svg" width="49%" alt="AI-Orchestrator. A local model plans the coding task. An agent carries it out."></a>
-<a href="https://github.com/vineet213/spotify_clone"><img src="./assets/print-music.svg" width="49%" alt="Spotify Clone. Play music, chat, and see what your friends have on."></a>
-<a href="https://github.com/vineet213/pixel-bouquet"><img src="./assets/print-bouquet.svg" width="49%" alt="Pixel Bouquet. For when you can't send real flowers."></a>
 </p>
 
-<a href="https://github.com/vineet213/flutter_apps_test"><img src="./assets/flutter.svg" width="100%" alt="Flutter Apps. Dice, quiz, chat, BMI. Learning mobile one app at a time."></a>
+<p align="center">
+<img src="./assets/college.svg" width="100%" alt="Built in college">
+<a href="https://github.com/vineet213/spotify_clone"><img src="./assets/college-music.svg" width="32.5%" alt="Spotify Clone. Play, chat, listen together."></a>
+<a href="https://github.com/vineet213/pixel-bouquet"><img src="./assets/college-bouquet.svg" width="32.5%" alt="Pixel Bouquet. Flowers you can send."></a>
+<a href="https://github.com/vineet213/flutter_apps_test"><img src="./assets/college-flutter.svg" width="32.5%" alt="Flutter Apps. Dice, quiz, chat, BMI."></a>
+</p>
 
 <a href="mailto:s.vineet2004@gmail.com"><img src="./assets/closing.svg" width="100%" alt="Need a website? Email me and let's talk about it."></a>
