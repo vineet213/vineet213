@@ -1,51 +1,23 @@
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/fields-dark.svg">
+  <img src="./assets/fields-light.svg" width="100%" alt="Vineet Singh, web developer, Pune. A linocut-style landscape of ploughed fields, trees and a warehouse under an orange sun.">
+</picture>
 
-<img src="./assets/header.svg" width="100%" alt="Vineet Singh, freelance web developer" />
+<br>
 
-<br/><br/>
+I'm a freelance web developer. I design and build websites for businesses, then stay on for the unglamorous part: SEO, hosting and upkeep. I graduated in Computer Engineering from AISSMS IOIT in 2026.
 
-<a href="https://www.linkedin.com/in/vineetsingh213"><img src="https://img.shields.io/badge/LinkedIn-Let's_connect-22d3ee?style=for-the-badge&labelColor=15102e" alt="LinkedIn" /></a>
-<a href="mailto:s.vineet2004@gmail.com"><img src="https://img.shields.io/badge/Email-Say_hello-ff5fa8?style=for-the-badge&logo=gmail&logoColor=white&labelColor=15102e" alt="Email" /></a>
-<img src="https://komarev.com/ghpvc/?username=vineet213&style=for-the-badge&color=a78bfa&label=Profile+Views" alt="Profile views" />
+### Client work
 
-</div>
+**[Synergy Crop Solutions](https://www.synergycropsolutions.com/)** sells bio-fertilizers and crop protection to farmers and distributors in Maharashtra and Karnataka. I built their site from scratch: product catalogue, crop and disease finder, distributor locator, and an admin dashboard. It runs in English, Hindi, Kannada and Marathi. [Read the code](https://github.com/vineet213/synergy-crop-solutions)
 
-## ⚡ About me
+### Side projects
 
-- 💼 Freelance web developer building and maintaining **websites for real businesses**
-- 🌾 Designed, built and launched the platform for **[Synergy Crop Solutions](https://www.synergycropsolutions.com/)**
-- 🎓 Computer Engineering graduate, AISSMS IOIT Pune, 2026
-- 🤖 Exploring **local AI agents** on the side
-- 📬 Open to freelance web development and SEO projects
+**[AI-Orchestrator](https://github.com/vineet213/AI-Orchestrator)** gets a local model to plan a coding task, then hands the plan to an agent that does the work.<br>
+**[Spotify Clone](https://github.com/vineet213/spotify_clone)** is a music app where you can chat and see what your friends are playing.<br>
+**[Pixel Bouquet](https://github.com/vineet213/pixel-bouquet)** is for when you can't send real flowers.<br>
+**[Flutter Apps](https://github.com/vineet213/flutter_apps_test)** is where I learned mobile, one small app at a time.
 
-## 🚀 Featured projects
+### Working with me
 
-<div align="center">
-
-<a href="https://github.com/vineet213/synergy-crop-solutions"><img src="./assets/synergy.svg" width="100%" alt="Synergy Crop Solutions: full-stack platform for an agri-inputs company" /></a>
-
-<a href="https://github.com/vineet213/AI-Orchestrator"><img src="./assets/ai-orchestrator.svg" width="49%" alt="AI-Orchestrator: a local LLM plans, a coding agent builds" /></a>
-<a href="https://github.com/vineet213/spotify_clone"><img src="./assets/spotify-clone.svg" width="49%" alt="Spotify Clone: music app with live chat" /></a>
-
-<a href="https://github.com/vineet213/flutter_apps_test"><img src="./assets/flutter-apps.svg" width="49%" alt="Flutter Apps: a collection of small mobile apps" /></a>
-<a href="https://github.com/vineet213/pixel-bouquet"><img src="./assets/pixel-bouquet.svg" width="49%" alt="Pixel Bouquet: an animated bouquet web page" /></a>
-
-</div>
-
-## 🛠️ Tech stack
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,html,css,vite&theme=dark" alt="React, Next.js, TypeScript, JavaScript, Tailwind CSS, HTML, CSS, Vite" />
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,python,flutter,dart,git,github&theme=dark" alt="Node.js, Express, MongoDB, Python, Flutter, Dart, Git, GitHub" />
-
-</div>
-
-## 📊 Most used languages
-
-<div align="center">
-
-<img src="https://readme-stats-vineet213.vercel.app/api/top-langs/?username=vineet213&layout=compact&hide_border=true&bg_color=15102e&title_color=a78bfa&text_color=c7c9e0" height="170" alt="Most used languages" />
-
-</div>
+I mostly use React, Next.js, TypeScript, Node and MongoDB. If your business needs a website, or the one you have needs help, [email me](mailto:s.vineet2004@gmail.com) or find me on [LinkedIn](https://www.linkedin.com/in/vineetsingh213).
