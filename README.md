@@ -12,6 +12,8 @@ I'm a freelance web developer. I design and build websites for businesses, then 
 
 <a href="https://www.synergycropsolutions.com/"><img src="./assets/print-synergy.svg" width="100%" alt="Synergy Crop Solutions, client work. Product catalogue, crop and disease finder, distributor locator and admin dashboard, in four languages."></a>
 
+<a href="https://ndrsmartspaces.com"><img src="./assets/print-ndr.svg" width="100%" alt="NDR Smart Spaces, client work. Corporate site for a developer of Grade A warehouses across India, with a portfolio map and custom content admin."></a>
+
 <p align="center">
 <a href="https://github.com/vineet213/AI-Orchestrator"><img src="./assets/print-ai.svg" width="49%" alt="AI-Orchestrator. A local model plans the coding task. An agent carries it out."></a>
 <a href="https://github.com/vineet213/spotify_clone"><img src="./assets/print-music.svg" width="49%" alt="Spotify Clone. Play music, chat, and see what your friends have on."></a>
