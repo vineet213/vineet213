@@ -42,11 +42,10 @@
 
 </div>
 
-## 📊 GitHub activity
+## 📊 Most used languages
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com/?user=vineet213&hide_border=true&background=15102E&stroke=2A2450&ring=A78BFA&fire=FF5FA8&currStreakNum=FFFFFF&sideNums=22D3EE&currStreakLabel=A78BFA&sideLabels=C7C9E0&dates=8B8DB0" height="170" alt="GitHub contribution streak" />
 <img src="https://readme-stats-vineet213.vercel.app/api/top-langs/?username=vineet213&layout=compact&hide_border=true&bg_color=15102e&title_color=a78bfa&text_color=c7c9e0" height="170" alt="Most used languages" />
 
 </div>
