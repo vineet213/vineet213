@@ -3,21 +3,20 @@
   <img src="./assets/fields-light.svg" width="100%" alt="Vineet Singh, web developer, Pune. A linocut-style landscape of ploughed fields, trees and a warehouse under an orange sun.">
 </picture>
 
-<br>
+<img src="./assets/ticker.svg" width="100%" alt="React, Next.js, TypeScript, Node.js, Express, MongoDB, Tailwind CSS, Python, Flutter, SEO">
 
-I'm a freelance web developer. I design and build websites for businesses, then stay on for the unglamorous part: SEO, hosting and upkeep. I graduated in Computer Engineering from AISSMS IOIT in 2026.
+I'm a freelance web developer. I design and build websites for businesses, then stay on for the unglamorous part: SEO, hosting and upkeep. Computer Engineering, AISSMS IOIT, class of 2026.
 
-### Client work
+<a href="mailto:s.vineet2004@gmail.com"><img src="./assets/btn-email.svg" height="40" alt="Email me"></a>&nbsp;
+<a href="https://www.linkedin.com/in/vineetsingh213"><img src="./assets/btn-linkedin.svg" height="40" alt="LinkedIn"></a>
 
-**[Synergy Crop Solutions](https://www.synergycropsolutions.com/)** sells bio-fertilizers and crop protection to farmers and distributors in Maharashtra and Karnataka. I built their site from scratch: product catalogue, crop and disease finder, distributor locator, and an admin dashboard. It runs in English, Hindi, Kannada and Marathi. [Read the code](https://github.com/vineet213/synergy-crop-solutions)
+<a href="https://www.synergycropsolutions.com/"><img src="./assets/print-synergy.svg" width="100%" alt="Synergy Crop Solutions, client work. Product catalogue, crop and disease finder, distributor locator and admin dashboard, in four languages."></a>
 
-### Side projects
+<p align="center">
+<a href="https://github.com/vineet213/AI-Orchestrator"><img src="./assets/print-ai.svg" width="49%" alt="AI-Orchestrator. A local model plans the coding task. An agent carries it out."></a>
+<a href="https://github.com/vineet213/spotify_clone"><img src="./assets/print-music.svg" width="49%" alt="Spotify Clone. Play music, chat, and see what your friends have on."></a>
+<a href="https://github.com/vineet213/pixel-bouquet"><img src="./assets/print-bouquet.svg" width="49%" alt="Pixel Bouquet. For when you can't send real flowers."></a>
+<a href="https://github.com/vineet213/flutter_apps_test"><img src="./assets/print-flutter.svg" width="49%" alt="Flutter Apps. Dice, quiz, chat, BMI. Learning mobile one app at a time."></a>
+</p>
 
-**[AI-Orchestrator](https://github.com/vineet213/AI-Orchestrator)** gets a local model to plan a coding task, then hands the plan to an agent that does the work.<br>
-**[Spotify Clone](https://github.com/vineet213/spotify_clone)** is a music app where you can chat and see what your friends are playing.<br>
-**[Pixel Bouquet](https://github.com/vineet213/pixel-bouquet)** is for when you can't send real flowers.<br>
-**[Flutter Apps](https://github.com/vineet213/flutter_apps_test)** is where I learned mobile, one small app at a time.
-
-### Working with me
-
-I mostly use React, Next.js, TypeScript, Node and MongoDB. If your business needs a website, or the one you have needs help, [email me](mailto:s.vineet2004@gmail.com) or find me on [LinkedIn](https://www.linkedin.com/in/vineetsingh213).
+<a href="mailto:s.vineet2004@gmail.com"><img src="./assets/closing.svg" width="100%" alt="Need a website? Email me and let's talk about it."></a>
