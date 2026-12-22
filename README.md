@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/fields-dark.svg">
-  <img src="./assets/fields-light.svg" width="100%" alt="Vineet Singh, web developer, Pune. A linocut-style landscape of ploughed fields, trees and a warehouse under an orange sun.">
+  <img src="./assets/fields-light.svg" width="100%" alt="Vineet Singh, web developer, Pune. A linocut-style landscape of ploughed fields, trees and a warehouse under a big sun.">
 </picture>
 
 <img src="./assets/ticker.svg" width="100%" alt="React, Next.js, TypeScript, Node.js, Express, MongoDB, Tailwind CSS, Python, Flutter, SEO">
@@ -16,6 +16,8 @@ I'm a freelance web developer. I design and build websites for businesses, then 
 <a href="https://www.synergycropsolutions.com/"><img src="./assets/synergy.svg" width="49%" alt="Synergy Crop Solutions, client work. Product catalogue, crop and disease finder, distributor locator and admin dashboard, in four languages."></a>
 <a href="https://github.com/vineet213/AI-Orchestrator"><img src="./assets/print-ai.svg" width="49%" alt="AI-Orchestrator. A local model plans the coding task. An agent carries it out."></a>
 </p>
+
+<a href="https://vineet213.github.io/Repocity/"><img src="./assets/repocity.svg" width="100%" alt="RepoCity, open source. Any public GitHub repo, built as a 3D city, with a guided tour, a pull request view and a GitHub Action."></a>
 
 <p align="center">
 <img src="./assets/college.svg" width="100%" alt="Built in college">
