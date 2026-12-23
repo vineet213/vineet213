@@ -1,7 +1,7 @@
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/fields-dark.svg"><img align="top" src="./assets/fields-light.svg" width="100%" alt="Vineet Singh, web developer, Pune. A linocut-style landscape of ploughed fields, trees and a warehouse under a big sun."></picture
-><img align="top" src="./assets/ticker.svg" width="100%" alt="React, Next.js, TypeScript, Node.js, Express, MongoDB, Tailwind CSS, Python, Flutter, SEO"></p>
+><img align="top" src="./assets/ticker.svg" width="100%" alt="React, Next.js, TypeScript, Node.js, Express, MongoDB, Tailwind CSS, Python, Rust, WebAssembly, Flutter, SEO"></p>
 
-I'm a freelance web developer. I design and build websites for businesses, then stay on for the unglamorous part: SEO, hosting and upkeep. Computer Engineering, AISSMS IOIT, class of 2026.
+I'm a freelance web developer. I design and build websites for businesses, then stay on for the unglamorous part: SEO, hosting and upkeep. On the side I build odd, useful things for the browser. Computer Engineering, AISSMS IOIT, class of 2026.
 
 <a href="mailto:s.vineet2004@gmail.com"><img src="./assets/btn-email.svg" height="40" alt="Email me"></a>&nbsp;
 <a href="https://www.linkedin.com/in/vineetsingh213"><img src="./assets/btn-linkedin.svg" height="40" alt="LinkedIn"></a>
