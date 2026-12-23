@@ -7,6 +7,7 @@ I'm a freelance web developer. I design and build websites for businesses, then 
 <a href="https://www.linkedin.com/in/vineetsingh213"><img src="./assets/btn-linkedin.svg" height="40" alt="LinkedIn"></a>
 
 <p
+><a href="https://vineet213.github.io/mousebender/"><img align="top" src="./assets/mousebender.svg" width="100%" alt="Mousebender, open source. Draw a shape in the air and your browser obeys. A webcam is all it needs. Built with Rust, WebAssembly and WebGL."></a
 ><a href="https://ndrsmartspaces.com"><img align="top" src="./assets/ndr.svg" width="100%" alt="NDR Smart Spaces, client work. Corporate site for a developer of Grade A warehouses across India, with a portfolio map and custom content admin."></a
 ><a href="https://www.synergycropsolutions.com/"><img align="top" src="./assets/synergy.svg" width="50%" alt="Synergy Crop Solutions, client work. Product catalogue, crop and disease finder, distributor locator and admin dashboard, in four languages."></a
 ><a href="https://github.com/vineet213/AI-Orchestrator"><img align="top" src="./assets/print-ai.svg" width="50%" alt="AI-Orchestrator. A local model plans the coding task. An agent carries it out."></a
